@@ -1,12 +1,12 @@
 # Cyber Labs Portfolio
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue.svg) ![License](https://img.shields.io/badge/license-MIT-green.svg) ![Build Status](https://img.shields.io/badge/build-passing-success.svg)
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg) ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 ## 🎯 Review Me Fast
 
 **Who I Am:** Cybersecurity professional with hands-on expertise in DNS security, network traffic analysis, and security monitoring infrastructure.
 
-**Target Roles:** SOC Analyst | Security Engineer | Network Security Analyst
+**Target Roles:** SOC Analyst | IT Support | Network Security Analyst
 
 **Top 3 Labs:**
 1. [DNS Security Analysis (BIND9)](https://yveszamor21.github.io/cyber-labs-portfolio/labs/dns-bind9.html) - DNS server hardening and security monitoring
